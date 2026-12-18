@@ -1,1 +1,0 @@
-# galaxy-ingin-memberikan-ucapan
